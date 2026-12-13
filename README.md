@@ -79,6 +79,19 @@ CareerPath AI is an educational project. Its recommendations are intended to sup
 **Program:** Lenovo LEAP AI Capstone  
 **Domain:** Artificial Intelligence & Generative AI  
 **Developed Using:** Python
-
 ---
 *Developed as a beginner-level AI project for educational purposes.*
+
+## 📸 Project Screenshots
+
+### 1. Career Explorer
+![Career Explorer](screenshots/CareerExplorer01.png)
+
+### 2. Career Search
+![Career Search](screenshots/CareerSearch01.png)
+
+### 3. Career Learning Roadmap
+![Career Roadmap](screenshots/CareerRoadmap01.png)
+
+### 4. Top 3 Career Recommendations
+![Top 3 Careers](screenshots/Top3Careers01.png)
