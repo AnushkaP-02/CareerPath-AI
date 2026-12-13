@@ -34,17 +34,29 @@ CareerPath AI aims to make career exploration easier through a simple, beginner-
 5. Students can explore career details and learning suggestions.
 
 ## 📂 Project Structure
+
 ```text
-CareerAI_path/
+CareerPath-AI/
 │
-├── Careerpath.csv
-├── Explore_Dataset.py
-├── Career_preparation.py
-├── Recommendation.py
+├── screenshots/
+│   ├── CareerExplorer01.png
+│   ├── CareerExplorer02.png
+│   ├── CareerExplorer03.png
+│   ├── CareerRoadmap01.png
+│   ├── CareerRoadmap02.png
+│   ├── CareerSearch01.png
+│   ├── CareerSearch02.png
+│   ├── Top3Careers01.png
+│   ├── Top3career03.png
+│   └── Top3careers02.png
+│
 ├── CareerExplorer.py
+├── Career_preparation.py
+├── Careerpath.csv
 ├── Carrersearch.py
+├── Explore_Dataset.py
 ├── Learningroadmap.py
-├── CareerPath AI.docx
+├── Recommendation.py
 └── README.md
 ```
 
