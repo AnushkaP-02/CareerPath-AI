@@ -1,0 +1,16 @@
+career_name,category,interests,subjects,skills,description,learning
+Software Developer,Technology,Computers|Programming|Problem-solving,Mathematics|Computer Science,Python|Coding|Logical Thinking,Develops software applications and computer programs.,Learn Python and build small applications.
+Data Analyst,Technology,Numbers|Data|Problem-solving,Mathematics|Statistics|Computer Science,Python|Excel|Data Analysis,Studies data to identify patterns and useful information.,Learn Excel Python and data visualization.
+AI/ML Engineer,Technology,AI|Technology|Mathematics,Mathematics|Computer Science|Statistics,Python|Mathematics|Problem-solving,Develops intelligent systems that learn from data.,Explore Python and beginner machine learning.
+Cybersecurity Analyst,Technology,Computers|Security|Technology,Computer Science|Mathematics,Networking|Problem-solving|Computer Skills,Helps protect computer systems and information.,Learn computer networks and online safety.
+Civil Engineer,Engineering,Construction|Design|Problem-solving,Mathematics|Physics,Planning|Mathematics|Technical Drawing,Plans and develops buildings roads and infrastructure.,Explore engineering drawing and basic physics.
+Mechanical Engineer,Engineering,Machines|Design|Technology,Mathematics|Physics,Problem-solving|Design|Technical Skills,Designs and develops machines and mechanical systems.,Explore mechanics and basic engineering projects.
+Doctor,Healthcare,Medicine|Biology|Helping People,Biology|Chemistry,Communication|Scientific Thinking|Empathy,Diagnoses and treats health conditions.,Study biology and explore human anatomy.
+Nurse,Healthcare,Healthcare|Helping People|Biology,Biology|Chemistry,Communication|Teamwork|Empathy,Provides patient care and supports healthcare teams.,Learn human biology and basic health science.
+Biotechnologist,Science,Biology|Research|Technology,Biology|Chemistry,Research|Laboratory Skills|Scientific Thinking,Uses biological systems in scientific and technological applications.,Explore genetics and biotechnology.
+Environmental Scientist,Science,Nature|Environment|Research,Biology|Geography|Chemistry,Research|Observation|Data Analysis,Studies environmental problems and possible solutions.,Explore ecology and environmental science.
+Architect,Design,Buildings|Creativity|Design,Mathematics|Art,Creativity|Planning|Technical Drawing,Designs buildings and plans spaces.,Practice drawing and explore architectural design.
+Graphic Designer,Creative Arts,Art|Creativity|Digital Design,Art|Computer Science,Creativity|Visual Communication|Design,Creates visual designs for digital and printed media.,Learn design principles and digital design tools.
+Teacher,Education,Teaching|Learning|Helping Others,Relevant Teaching Subject,Communication|Patience|Explanation,Educates students and helps them develop knowledge.,Practice explaining concepts and explore teaching methods.
+Accountant,Business,Numbers|Finance|Business,Mathematics|Economics,Numerical Skills|Organization|Attention to Detail,Maintains and analyzes financial records.,Explore accounting basics and spreadsheets.
+Entrepreneur,Business,Business|Creativity|Innovation,Mathematics|Economics,Communication|Planning|Problem-solving,Creates and manages business ventures.,Explore business ideas and basic financial literacy.
